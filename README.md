@@ -1,6 +1,6 @@
 # bibliometric-auto
 
-**An AI skill for bibliometric analysis and science mapping.** [Türkçe](README.tr.md)
+**A language model skill for bibliometric analysis and science mapping.** [Türkçe](README.tr.md)
 
 `bibliometric-auto` takes a screened dataset, or raw Scopus and Web of Science exports, and produces numbered, captioned and annotated tables and figures. Python scripts do the calculations. The model sets up the analysis with you, runs the scripts, checks the output and reports observations without interpretation.
 

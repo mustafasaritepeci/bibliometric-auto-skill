@@ -1,6 +1,6 @@
 # bibliometric-auto
 
-**Bibliyometrik analiz ve bilim haritalama için bir yapay zekâ becerisi.** [English](README.md)
+**Bibliyometrik analiz ve bilim haritalama için bir dil modeli becerisi.** [English](README.md)
 
 `bibliometric-auto`, elemesi tamamlanmış bir veri setinden ya da ham Scopus ve Web of Science dosyalarından numaralı, başlıklı ve notlu tablo ve şekiller üretir. Hesapları Python betikleri yapar. Model analizi sizinle birlikte kurar, betikleri çalıştırır, çıktıyı denetler ve yorum katmadan gözlemleri aktarır.
 
