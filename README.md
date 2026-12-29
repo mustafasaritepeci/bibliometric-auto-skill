@@ -1,6 +1,6 @@
 # bibliometric-auto
 
-**A Claude skill for bibliometric analysis and science mapping.** [Türkçe](README.tr.md)
+**An AI skill for bibliometric analysis and science mapping.** [Türkçe](README.tr.md)
 
 `bibliometric-auto` takes a screened dataset, or raw Scopus and Web of Science exports, and produces numbered, captioned and annotated tables and figures. Python scripts do the calculations. The model sets up the analysis with you, runs the scripts, checks the output and reports observations without interpretation.
 
@@ -28,15 +28,12 @@ The work stops at three checkpoints (data decisions, analysis plan, findings). A
 
 ## Install
 
-**Claude (web or desktop app).** Download `bibliometric-auto.skill` from the [latest release](../../releases/latest) and upload it as a skill in Claude's settings. Code execution must be enabled.
+The skill consists of an instruction file (`SKILL.md`), reference documents and Python scripts. It can be used in ChatGPT, Claude, Gemini and other language models that can read files and run code.
 
-**Claude Code.**
+1. Download `bibliometric-auto.skill` from the [latest release](../../releases/latest). It is a ZIP archive; if your platform asks for a `.zip` file, change the extension.
+2. If the platform supports skills, upload the file as a skill. If it does not, attach the file to a conversation and ask the model to follow the instructions in `SKILL.md`.
 
-```bash
-git clone https://github.com/mustafasaritepeci/bibliometric-auto-skill.git
-cp -r bibliometric-auto-skill/bibliometric-auto ~/.claude/skills/
-pip install -r bibliometric-auto-skill/bibliometric-auto/requirements.txt
-```
+Code execution must be enabled. The required Python packages are listed in `bibliometric-auto/requirements.txt`. The scripts can also be run on their own (Python 3.9+).
 
 ## Use
 

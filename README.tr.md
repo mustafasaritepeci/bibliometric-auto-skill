@@ -1,6 +1,6 @@
 # bibliometric-auto
 
-**Bibliyometrik analiz ve bilim haritalama için bir Claude becerisi.** [English](README.md)
+**Bibliyometrik analiz ve bilim haritalama için bir yapay zekâ becerisi.** [English](README.md)
 
 `bibliometric-auto`, elemesi tamamlanmış bir veri setinden ya da ham Scopus ve Web of Science dosyalarından numaralı, başlıklı ve notlu tablo ve şekiller üretir. Hesapları Python betikleri yapar. Model analizi sizinle birlikte kurar, betikleri çalıştırır, çıktıyı denetler ve yorum katmadan gözlemleri aktarır.
 
@@ -28,9 +28,12 @@ Süreç üç kontrol noktasında durur: veri kararları, analiz planı, bulgular
 
 ## Kurulum
 
-**Claude (web ya da masaüstü).** [Son sürümden](../../releases/latest) `bibliometric-auto.skill` dosyasını indirip Claude ayarlarından beceri olarak yükleyin. Kod çalıştırma açık olmalıdır.
+Beceri bir yönerge dosyasından (`SKILL.md`), başvuru belgelerinden ve Python betiklerinden oluşur. ChatGPT, Claude, Gemini ve dosya okuyup kod çalıştırabilen diğer dil modellerinde kullanılabilir.
 
-**Claude Code.** `bibliometric-auto/` klasörünü `~/.claude/skills/` içine kopyalayın ve `pip install -r bibliometric-auto/requirements.txt` komutunu çalıştırın.
+1. [Son sürümden](../../releases/latest) `bibliometric-auto.skill` dosyasını indirin. Dosya bir ZIP arşividir; platformunuz `.zip` isterse uzantısını değiştirin.
+2. Platform beceri (skill) yüklemeyi destekliyorsa dosyayı beceri olarak yükleyin. Desteklemiyorsa dosyayı sohbete ekleyin ve modelden `SKILL.md` içindeki yönergeleri izlemesini isteyin.
+
+Kod çalıştırma açık olmalıdır. Gerekli Python paketleri `bibliometric-auto/requirements.txt` dosyasındadır. Betikler tek başına da çalıştırılabilir (Python 3.9+).
 
 ## Kullanım
 
